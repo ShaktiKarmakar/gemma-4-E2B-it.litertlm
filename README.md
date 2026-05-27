@@ -1,0 +1,2 @@
+# gemma-4-E2B-it.litertlm
+download steady
